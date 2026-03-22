@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">JC Intents</string>
+    <string name="intent_share">Compartir</string>
+    <string name="intent_alarm">Alarma\n</string>
+    <string name="intent_calendar">Calendario\n</string>
+    <string name="intent_camera">Camara</string>
+    <string name="intent_files">Archivos</string>
+    <string name="intent_settings">Configuración</string>
+    <string name="intent_contacts">Contactos</string>
+    <string name="intent_call">Marcar</string>
+    <string name="intent_email">Email</string>
+    <string name="intent_sms">Sms</string>
+    <string name="intent_maps">Mapas</string>
+    <string name="intent_music">Música</string>
+    <string name="intent_search">Buscar</string>
+    <string name="intent_web">Web</string>
+    <string name="no_apps">No hay apps conpatibles</string>
+</resources>
